@@ -1,0 +1,38 @@
+{
+	"PlayerData": [
+		{
+			"ID": 56415,
+			"Forename": "Ricardo",
+			"Surname": "Quaresma",
+			"ImageURL": "https://img.a.transfermarkt.technology/portrait/big/4188-1730293194.jpg?lm=4711"
+		}
+	],
+	"ClubData": [
+		{
+			"ID": 135,
+			"Name": "Beşiktaş JK",
+			"ShortName": "BJK",
+			"ImageURL": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Be%C5%9Fikta%C5%9F_logo.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original"
+		}
+	],
+	"LeagueData": [
+		{
+			"ID": 28,
+			"Name": "Trendyol Süper Lig",
+			"ImageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Trendyol_S%C3%BCper_Lig_logo_dikey.svg/500px-Trendyol_S%C3%BCper_Lig_logo_dikey.svg.png?utm_source=tr.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+		}
+	],
+	"CupData": [
+		{
+			"ID": 2,
+			"Name": "Türkiye Kupası",
+			"ImageURL": "https://img.a.transfermarkt.technology/erfolge/verybigquad/20.png?lm=1791356693"
+		}
+	],
+	"StadiumData": [
+		{
+			"ID": 135,
+			"Name": "Tüpraş Stadyumu"
+		}
+	]
+}
